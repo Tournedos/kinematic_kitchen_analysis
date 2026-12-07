@@ -1,0 +1,12 @@
+# data: .npz recordings (see README) and everything generated from them
+data/
+outputs/
+results/
+
+# editor settings (machine-specific paths)
+.vscode/
+
+# Python / Jupyter / macOS
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
